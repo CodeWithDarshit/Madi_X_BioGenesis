@@ -1,0 +1,35 @@
+# **Interview Preparation – Questions and Answers**
+
+**Question 1: Are Python and VS Code the same thing?**
+
+**Answer:** No. Python is a Programming Language and Interpreter, whereas VS Code is a Code Editor.
+
+**Question 2: What is an Algorithm?**
+
+**Answer:** An Algorithm is a set of clear and well-organized steps used to solve a particular problem.
+
+**Question 3: What is the output of&#x20;**`print(2 + 3)`**?**
+
+**Answer:** `5`
+
+**Question 4: If a program runs but produces an incorrect result, which type of error is it?**
+
+**Answer:** Logic Error.
+
+**Question 5: What is the Time Complexity of scanning a DNA sequence once?**
+
+**Answer:** O(n).
+
+## **10. Interview Preparation**
+
+**Q1. What is Input–Process–Output (IPO)?**
+
+**Answer:** It is a basic computing model in which a system receives input, performs operations on that input, and produces an output.
+
+**Q2. What is the difference between an Algorithm and a Program?**
+
+**Answer:** An Algorithm is a sequence of steps that describes how to solve a problem. A Program is the implementation of those steps using a Programming Language.
+
+**Q3. What is Big-O Notation?**
+
+**Answer:** Big-O Notation describes how an algorithm's time or additional memory requirements grow as the input size increases.
